@@ -1,0 +1,511 @@
+/* 
+Milonga Azul	#2C3E50	Encabezados, Logo (texto principal). 
+Alegría Naranja	#E67E22	Llamadas a la acción (CTAs), botones, iconos.
+Tango Beige	#F5F5DC	Fondos de página, áreas de descanso.
+Pampa Marrón	#795548	Detalles, marcos, texturas, elementos naturales.
+Fondo Claro	#FFFFFF	Fondo principal (Blanco puro).
+
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+body{
+    margin: 0 auto;
+    padding: 0;
+}
+header {
+    height: 80px;
+    background-color:#3e8bd8 ;
+    display: flex;
+    justify-content: space-between;
+
+
+}
+.logo {
+    max-width: 100%; 
+    max-height: 100%;   
+}
+nav ul{
+    display: flex;
+    list-style: none;
+}
+nav ul li{
+    padding: 10px;
+}
+nav ul li a{
+    color: #fff;
+    font-size: 1.2rem;
+    text-decoration: none;
+    font-family: 'open sans';
+}
+nav ul li a:hover{
+    font-weight: bold;
+}
+.carrito{
+    margin-right: 20px;
+    margin-top: 30px;
+    color: #fff;
+    font-size: 1.5rem;
+}
+.hero {
+   min-height: 100vh;
+   background-image: url('img/cachorros.jpg');
+   background-size: cover; 
+   background-position: center; 
+   background-repeat: no-repeat;
+   display: flex ;
+   justify-content: left;
+   align-items: center; 
+   flex-direction: column;
+   font-family: 'Montserrat';
+}
+.hero a{
+    text-decoration: none;
+    background-color:#E67E22 ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 25px;
+    padding-left: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #fff;
+}
+.hero a:hover{
+    background-color:#e08b41
+}
+.contenedor-contacto{
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 50%;
+
+    margin-top: 50px;
+    
+}
+.formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.inputnombre{
+    margin-top: 20px;
+}
+.botonenviar{
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+.contenedor-contacto h2{
+    text-align: center;
+}
+.contenedor-contacto label{
+    text-align: left;
+}
+.contenedor-contacto textarea{
+    width: 200px;
+}
+.footer-fijo  {
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 10px;
+    text-align: center;
+}
+.contenido-footer{
+    text-align: center;
+}
+.card {
+    
+    width: 310px; 
+    border: 1px solid #ddd; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    overflow: hidden; 
+    background-color: white;
+}
+
+.card-imagen {
+    
+    width: 100%; 
+    height: auto; 
+    display: block; 
+}
+
+.card-cuerpo {
+   
+    padding: 15px;
+}
+
+.card-titulo {
+   
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    color: #333;
+}
+
+.card-texto {
+    
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.card-boton {
+   
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s; 
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+.card-boton:hover {
+    background-color: #0056b3;
+}
+
+.productos {
+    max-width: 1000px;
+}
+
+.cards{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.ver-card {
+    width: 350px; 
+    margin: 20px; 
+    padding: 25px; 
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); 
+    background-color: #ffffff;
+    
+    
+    display: flex;
+    flex-direction: column;
+}
+
+
+.card-header {
+    border-bottom: 1px solid #f0f0f0; 
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.card-estrella{
+    font-size: 1.5em; 
+    color: #ffc107; 
+    margin-bottom: 5px;
+}
+
+.card-desarrollo {
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+
+.card-comentario {
+    font-style: italic;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex-grow: 1; 
+}
+
+
+.card-footer {
+    display: flex;
+    justify-content: space-between; 
+    font-size: 0.85em;
+    color: #888;
+    padding-top: 10px;
+    border-top: 1px solid #f0f0f0; 
+}
+
+.reviewer-name {
+    font-weight: bold;
+}
+
+.resenia{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f8f8; 
+}
+
+.contenedor {
+   
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    color: #007bff; 
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 40px;
+    padding-top: 20px;
+    border-bottom: 2px solid #ffcc00; 
+    display: inline-block;
+}
+
+
+.hero-nosotros {
+    background-color: #f0f0ff; 
+    padding: 80px 0;
+    text-align: center;
+    border-bottom: 5px solid #ffcc00; 
+}
+
+.hero-nosotros p {
+    font-size: 1.2em;
+    color: #555;
+}
+
+
+.historia-origen {
+    padding: 60px 0;
+}
+
+.historia-contenido {
+    
+    display: flex;
+    align-items: flex-start; 
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.historia-contenido p {
+    
+    flex: 2; 
+    font-size: 1.1em;
+    text-align: justify;
+}
+
+.imagen-fundadora {
+    flex: 1; 
+    text-align: center;
+}
+
+.imagen-fundadora img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+.mision-valores {
+    background-color: #fff;
+    padding: 60px 0;
+}
+
+.valores-grid {
+    
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.valor-item {
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.valor-item:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.valor-item h3 {
+    color: #ffcc00; 
+    font-size: 1.4em;
+    margin-top: 0;
+}
+
+
+.cta-nosotros {
+    background-color: #007bff;
+    color: white;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.cta-nosotros p {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+.boton-principal {
+    display: inline-block;
+    background-color: #ffcc00; 
+    color: #333;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 50px; 
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.boton-principal:hover {
+    background-color: #ffd633;
+}
+
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+    
+    .historia-contenido {
+        
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .historia-contenido p {
+        flex: auto;
+        text-align: left;
+    }
+    
+    .imagen-fundadora {
+        margin-top: 20px;
+    }
+
+    .valores-grid {
+       
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 10px;
+        text-align: center;
+    }
+
+    .productos {
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contenedor-contacto {
+        width: 100%;
+        margin: 20px;
+    }
+}
+.contenedor-nosotros{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    justify-content: space-around;
+}
+
+.menu li {
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2em;
+    padding: 15px;
+    display: block;
+}
+
+.menu a:hover {
+    background-color: #575757;
+}
+
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    
+    .menu-toggle {
+        display: block;
+        background-color: transparent;
+        color: white;
+        border: none;
+        font-size: 2em;
+        cursor: pointer;
+        padding: 10px;
+        position: absolute; 
+        right: 10px;
+        top: 10px;
+        z-index: 2; 
+    }
+
+   
+    .menu ul {
+        flex-direction: column;
+        align-items: center;
+        background-color: #333;
+        position: absolute; 
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh; 
+        display: none; 
+        z-index: 1;
+    }
+
+    
+    .menu ul.abierto {
+        display: flex;
+    }
+}
